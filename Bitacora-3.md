@@ -2,7 +2,7 @@ Durante la tercera sesión, modificamos el archivo joy_challenge.py, siguiendo l
 
    Para lograr esto, primero importamos training-pkg a través del repositorio de Duckietown, para colocarlo en los archivos de nuestro robot. Luego de esto, abrimos una serie de terminales para realizar diferntes acitividades, como verificar la información recibida por nodo, para acceder al archivo joy_challenge.py, para modificar este mismo archivo, entre otros. Para abrir estas terminales y modificarlas, fue necesario utilizar los conceptos vistos en clase. 
 
-   Luego, modificamos el template disponible para programar el movimiento de nuestro robot: en nuestro caso, como grupo decidimos utilizar los botones RT  y LT del mando de Xbox, junto al joystick superior izquierdo, para realizar los movimientos correspondientes. Los botones RT y LT permiten acelerar y retroceder, respectivamente, mientras que el joysitck le otorgaba dirección y giro. 
+   Luego, modificamos el template disponible para programar el movimiento de nuestro robot: en nuestro caso, como grupo decidimos utilizar los botones RT  y LT del mando de Xbox, junto al joystick superior izquierdo, para realizar los movimientos correspondientes. Los botones mencionados permiten acelerar y retroceder, respectivamente, mientras que el joysitck le otorgaba dirección y giro. 
 
    Para lograr esto, utilizamos la información recibida por el nodo a través del comando echo para verificar los valores y posiciones correspondientes a los botones correspondientes. En nuestro caso, definimos la velocidad v a través de la resta entre los valores de RT y LT, además definimos la velocidad omega con un ponderado de la dirección entregada por el joystick. 
 
