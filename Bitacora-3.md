@@ -1,8 +1,12 @@
   Durante la tercera sesión, modificamos el archivo joy_challenge.py, siguiendo las instrucciones de la presentación de la capacitación y los comandos aprendidos, para programar el movimiento de nuestro Duckiebot utilizando el mando de Xbox.
 
    Para lograr esto, primero importamos training-pkg a través del repositorio de Duckietown, para colocarlo en los archivos de nuestro robot. Luego de esto, abrimos una serie de terminales para realizar diferntes acitividades, como verificar la información recibida por nodo, para acceder al archivo joy_challenge.py, para modificar este mismo archivo, entre otros. Para abrir estas terminales y modificarlas, fue necesario utilizar los conceptos vistos en clase. 
+
    Luego, modificamos el template disponible para programar el movimiento de nuestro robot: en nuestro caso, como grupo decidimos utilizar los botones RT  y LT del mando de Xbox, junto al joystick superior izquierdo, para realizar los movimientos correspondientes. Los botones RT y LT permiten acelerar y retroceder, respectivamente, mientras que el joysitck le otorgaba dirección y giro. 
+
    Para lograr esto, utilizamos la información recibida por el nodo a través del comando echo para verificar los valores y posiciones correspondientes a los botones correspondientes. En nuestro caso, definimos la velocidad v a traves de la resta entre los valores de RT y LT, además definimos la velocidad omega con un ponderado de la direccion entregada por el joystick. 
+
    A pesar de que completamos la actividad, tuvimos varias dificultades a la hora de modificar le template correspondiente: al principio, no podiamos encontrar la manera de acceder a los datos del comando echo, principalmente porque no encontrabamos el topico correspondiente. Luego, a la hora de colocar los nodos y topicos, no sabiamos el nombre de estos, por lo que el duckiebot no recibía la información necesaria para moverse. 
-lgunos problemas con la modificación del template: al principio, fue para encontrar la manera de colocar los ejes de movimiento de nuesto joystick. 
+  Algunos problemas con la modificación del template: al principio, fue para encontrar la manera de colocar los ejes de movimiento de nuesto joystick. 
+
   En conclusión, a peasr de las dificultades encontradas a lo largo de la capacitación, fue posible completar el desafio de la semana: programar al Duckiebot para que este se moviera a través del joystick de Xbox y, a pesar de las distintas dificultades que encontramos en el camino, logramos termninar y presentar nuestro DUckiebot para la prueba de manejo. 
