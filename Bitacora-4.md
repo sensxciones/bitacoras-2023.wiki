@@ -1,6 +1,6 @@
  Durante el desafío de esta semana, como grupo tuvimos que modificar un template para lograr que la cámara de nuestro Duckiebot detectará la presencia de los patitos. 
 
-En primer lugar, realizamos un fork desde github del training-pkg, donde se encontraba el template necesario para nuestro objetivo. Luego de esto, nos conectamos a nuestro robot e abrimos las imágenes que esta nos entregaba. Después de varios intentos, modificamos el template para que la cámara detectara colores amarillos, para así identificar a los patos y los encerrara en un cuadrado rosado. 
+En primer lugar, realizamos un pull desde github del training-pkg, donde se encontraba el template necesario para nuestro objetivo. Luego de esto, nos conectamos a nuestro robot e abrimos las imágenes que esta nos entregaba. Después de varios intentos, modificamos el template para que la cámara detectara colores amarillos, para así identificar a los patos y los encerrara en un cuadrado rosado. 
 
 Varios de los conceptos vistos en clase fueron útiles, como los espacios de colores RGB o HSV, sistema con el cual se identifican los colores en las imágenes. Estos  nos permitieron modificar el template para la detección de los colores amarillos. 
 
